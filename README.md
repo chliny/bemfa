@@ -47,3 +47,7 @@
 如果此项目对你有帮助，可以扫描下方二维码请我喝杯咖啡 :)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="donate/wechat.png" width="200" title="使用微信扫一扫" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="donate/alipay.png" width="200" title="使用支付宝扫一扫" />
+
+发现还有另一个项目https://github.com/bemfa/behome/
+,你们可以去用用看,BeHome（原巴法云）智能家居设备的 Home Assistant 集成。此集成通过 Home Assistant 提供基于云端的 BeHome/巴法云物联网设备控制功能。
+
