@@ -2,7 +2,10 @@
 
 from typing import Final
 
-from homeassistant.backports.enum import StrEnum
+try:
+    from enum import StrEnum
+except ImportError:  # Python < 3.11, for older Home Assistant versions
+    from homeassistant.backports.enum import StrEnum
 
 DOMAIN: Final = "bemfa"
 
